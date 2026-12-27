@@ -1,0 +1,157 @@
+body {
+    font-family: Arial;
+    background: #f4f6f9;
+    margin: 0;
+}
+
+.header {
+    background: #174c72;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.header h2 {
+    margin: 0 0 5px;
+}
+
+.header p {
+    margin: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.menu {
+    margin-bottom: 25px;
+}
+
+.menu a {
+    display: inline-block;
+    background: #174c72;
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
+
+.menu a:hover {
+    background: #12405f;
+}
+
+.menu a.active {
+    background: #2e86c1;
+}
+
+.page {
+    display: block;
+}
+
+.page h2 {
+    margin-top: 0;
+    color: #174c72;
+}
+
+.info {
+    background: #e8f1f8;
+    padding: 10px 14px;
+    border-radius: 4px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: Arial;
+    font-size: 14px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #174c72;
+}
+
+.error {
+    color: red;
+}
+
+.result {
+    color: green;
+    font-weight: bold;
+}
+
+button {
+    background: #174c72;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #12405f;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+
+th {
+    background: #f4f6f9;
+}
+
+table form {
+    margin: 0;
+}
+
+table button {
+    padding: 6px 14px;
+}
+
+.btn-green {
+    background: #2e7d32;
+}
+
+.btn-green:hover {
+    background: #1b5e20;
+}
+
+.btn-red {
+    background: #e53935;
+}
+
+.btn-red:hover {
+    background: #c62828;
+}
